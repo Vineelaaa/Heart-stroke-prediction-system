@@ -65,7 +65,7 @@ The project utilizes healthcare stroke prediction data containing patient demogr
 Clone the repository:
 
 ```bash
-git clone https://github.com/harinisrikb/Heart-stroke-prediction.git
+git clone https://github.com/Vineela/Heart-stroke-prediction.git
 cd Heart-stroke-prediction
 ```
 
