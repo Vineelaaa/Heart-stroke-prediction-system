@@ -107,8 +107,6 @@ python model_training.py
 
 ## Author
 
-**Harini Sri K B**
+**Vineela**
 
-GitHub: https://github.com/harinisrikb
-
-LinkedIn: https://linkedin.com/in/harini-sri-k-b-a06214323
+LinkedIn: https://www.linkedin.com/in/vineela-p-2a229537b
