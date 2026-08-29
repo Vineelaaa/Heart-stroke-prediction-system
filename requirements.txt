@@ -1,0 +1,6 @@
+Flask
+pandas
+numpy
+scikit-learn
+mysql-connector-python
+reportlab
